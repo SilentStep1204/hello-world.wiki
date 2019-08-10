@@ -1,1 +1,1 @@
-.
+.https://github.com/SilentStep1204/hello-world.wiki.git
